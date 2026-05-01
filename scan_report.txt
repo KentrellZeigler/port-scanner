@@ -1,0 +1,11 @@
+--- Port Scan Report ---
+Generated: 2026-05-01 04:11:30
+Host scanned: 127.0.0.1
+Ports scanned: 1-8084
+
+[OPEN] Port 5000 (commplex-main)
+[OPEN] Port 7000 (afs3-fileserver)
+[OPEN] Port 8080 (http-alt)
+
+Total open ports: 3
+--- Scan Complete ---
